@@ -1,0 +1,8 @@
+*.log
+*.txt
+*.pcap
+*.pcapng
+result.json
+lte_capability.json
+__pycache__/
+.venv/
